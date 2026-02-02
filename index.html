@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vue 시작</title>
+</head>
+<body>
+  <div id="app">
+    <h1>{{ message }}</h1>
+    <button @click="message = 'Vue 재밌다'">
+      클릭
+    </button>
+  </div>
+
+  <script src="https://unpkg.com/vue@3"></script>
+  <script>
+    const { createApp } = Vue
+
+    createApp({
+      data() {
+        return {
+          message: '안녕하세요 Vue'
+        }
+      }
+    }).mount('#app')
+  </script>
+</body>
+</html>
